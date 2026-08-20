@@ -1,0 +1,7 @@
+# Ignore raw dataset files
+Datasets/
+*.csv
+
+# Ignore local config files containing sensitive details
+config/*.ini
+!config/config.ini.example
