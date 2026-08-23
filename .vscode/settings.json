@@ -10,8 +10,8 @@
             "server": "localhost",
             "port": 3306,
             "driver": "MySQL",
-            "name": "Warehouse",
-            "database": "olist_silver",
+            "name": "project",
+            "database": "olist_gold",
             "username": "root",
             "askForPassword": true
         }
